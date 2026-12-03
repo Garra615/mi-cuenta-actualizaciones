@@ -1,0 +1,4 @@
+{
+ "payload": "{\"app\":\"mi-cuenta\",\"tipo\":\"carcasa\",\"version\":\"2.3.1\",\"carcasa\":3,\"fecha\":\"2026-12-03T18:28:17.219Z\",\"notas\":[\"Versión de prueba: confirma que la app completa se actualiza sola\",\"No cambia nada más\"],\"windows\":{\"url\":\"https://github.com/Garra615/mi-cuenta-actualizaciones/releases/download/v2.3.1/MiCuenta-2.3.1-Windows.zip\",\"sha256\":\"cadfeb3d8804498b0ea07dc403c25eba327dcc2bb5e80696615fa915ace57bda\",\"bytes\":158501293},\"android\":{\"url\":\"https://github.com/Garra615/mi-cuenta-actualizaciones/releases/download/v2.3.1/MiCuenta-2.3.1.apk\",\"sha256\":\"eb003c52a81ff8e4f8fbb7966c6d3af42df9d0b61465bdcfe3bd5c839e78e8af\",\"bytes\":972630,\"versionCode\":5}}",
+ "firma": "MEQCIBOw5bQRDgylJ1iitNmkeewW8tiEu3dkHZu3Y6UeKUahAiBcj5mC9Ujtr7lEtrRC/UCaQ8TJ63jLafWeHPAnE0ZmwQ=="
+}
